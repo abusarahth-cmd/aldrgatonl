@@ -382,6 +382,43 @@
         .badge-danger { background: #fee2e2; color: #b91c1c; }
         .badge-success { background: #dcfce7; color: #15803d; }
         .badge-warning { background: #fef3c7; color: #b45309; }
+        .badge-version {
+            background: #e0f2fe;
+            color: #0369a1;
+            border: 1px solid #bae6fd;
+            padding: 0.2rem 0.65rem;
+            border-radius: 9999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            direction: ltr;
+            box-shadow: 0 1px 2px rgba(2, 132, 199, 0.08);
+            font-family: 'Tajawal', sans-serif;
+            letter-spacing: 0.5px;
+            user-select: none;
+            transition: all 0.2s ease;
+        }
+        .badge-version:hover {
+            background: #bae6fd;
+            color: #0284c7;
+        }
+        .badge-version-sidebar {
+            background: rgba(224, 242, 254, 0.15);
+            color: #bae6fd;
+            border: 1px solid rgba(186, 230, 253, 0.3);
+            padding: 0.15rem 0.55rem;
+            border-radius: 9999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            direction: ltr;
+            vertical-align: middle;
+            font-family: 'Tajawal', sans-serif;
+            user-select: none;
+        }
 
         .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: none; align-items: center; justify-content: center; z-index: 1000; pointer-events: none; }
         .modal-backdrop.active { display: flex; pointer-events: auto; }
@@ -556,7 +593,7 @@
     <!-- القائمة الجانبية -->
     <aside class="sidebar">
         <div class="sidebar-header">
-            <h2><i class="fas fa-graduation-cap"></i> سجل الدرجات الذكي</h2>
+            <h2><i class="fas fa-graduation-cap"></i> سجل الدرجات الذكي <span class="badge-version-sidebar">v10.0</span></h2>
             <p id="sidebar-subtitle">نظام متابعة ورصد الدرجات</p>
         </div>
         <ul class="nav-menu">
@@ -603,6 +640,7 @@
                     <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
                         <h3 id="top-school-name" style="font-size: 1.05rem; color: var(--secondary);">اسم المدرسة غير محدد</h3>
                         <span id="top-stage-badge" class="badge" style="background: #e0f2fe; color: #0284c7; font-size: 0.8rem; border: 1px solid #bae6fd; font-weight: 700;">المرحلة الثانوية</span>
+                        <span id="top-version-badge" class="badge-version" title="إصدار النظام"><i class="fas fa-code-branch" style="font-size: 0.7rem;"></i> v10.0</span>
                     </div>
                     <p id="top-edu-dept" style="font-size: 0.8rem; color: var(--text-muted);">إدارة التعليم - القسم: بنين</p>
                 </div>
